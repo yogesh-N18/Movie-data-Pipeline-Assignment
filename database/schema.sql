@@ -42,4 +42,3 @@ CREATE TABLE IF NOT EXISTS ratings (
 
 
 
-select * from movie_genres wher limit 10
