@@ -101,7 +101,8 @@ Working with CSV exports plus a third-party API gets messy fast, so I broke the 
 
 ## Analytical Questions and Results
 
-These results come from running `database/queries.sql` against `movies_db` on a 25-movie test batch (`--limit 25`, all from 1995). Markdown tables keep the numbers easy to verify; charts are better saved for the walkthrough.
+These results come from running `database/queries.sql` against `movies_db`. Markdown tables keep the numbers easy to verify; charts are better saved for the walkthrough.
+> **Note on sample size:** These results come from a `--limit 25` test batch (all from 1995) used to validate the end-to-end pipeline while staying within OMDb's free daily API quota. Omit `--limit` to process the full dataset.
 
 ### 1. Which movie has the highest average rating?
 
